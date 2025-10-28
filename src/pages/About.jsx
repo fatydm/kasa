@@ -1,4 +1,3 @@
-import React from "react";
 import Navigation from "../components/Navigation";
 import Banner from '../assets/img-about.png';
 import '../sass/about.scss'

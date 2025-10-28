@@ -1,4 +1,4 @@
-import React from "react";
+
 import '../sass/footer.scss';
 import logoFooter from '../assets/logoFooter.png'
 

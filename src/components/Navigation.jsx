@@ -1,4 +1,4 @@
-import React from "react";
+
 import { NavLink } from 'react-router-dom';
 import logoKasa from '../assets/logoKasa.png';
 import '../sass/navigation.scss'

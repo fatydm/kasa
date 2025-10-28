@@ -1,5 +1,5 @@
 
-import React from "react";
+
 import Banner from '../assets/img-home.png';
 import '../sass/home.scss';
 
