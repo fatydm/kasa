@@ -1,8 +1,21 @@
-# React + Vite
+# Kasa · Catalogue de logements
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[Voir le projet](https://kasaproject.vercel.app/) · [Étude de cas](https://fatydm.github.io/fatydm.portfolio/projets/kasa/)
 
-Currently, two official plugins are available:
+**React · React Router · Vite**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+J’ai utilisé une seule route dynamique, `/logement/:id`, pour afficher les logements du catalogue JSON. Si l’identifiant ne correspond à aucune annonce, l’application affiche la page d’erreur.
+
+## Deux cas à tester
+
+- Une seule photo dans l’annonce ? Les flèches du carrousel disparaissent.
+- Plusieurs photos ? Depuis la première, le bouton « précédent » affiche la dernière.
+
+[Lire le composant Carousel](./src/components/Carousel.jsx)
+
+## Lancer le projet en local
+
+```sh
+npm install
+npm run dev
+```
